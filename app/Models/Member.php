@@ -8,7 +8,6 @@ use Illuminate\Database\Eloquent\Concerns\HasUuids;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\HasOne;
 
-#
 #[Table("members")]
 #[Fillable(["member_code", "name", "email", "status"])]
 class Member extends Model
